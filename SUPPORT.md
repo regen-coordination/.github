@@ -2,11 +2,12 @@
 
 Start with the affected project's README and contributor guidance, then search its existing issues and pull requests.
 
-| Project | Questions and work requests |
+| What do you need help with? | Where to ask |
 | --- | --- |
-| [Regen Knowledge Commons](https://github.com/regen-coordination/knowledge-commons) | [Knowledge Commons issues](https://github.com/regen-coordination/knowledge-commons/issues) |
-| [Regen Toolkit](https://github.com/regen-coordination/regen-toolkit) | [Toolkit issues](https://github.com/regen-coordination/regen-toolkit/issues) |
-| [Regen Coordination OS](https://github.com/regen-coordination/regen-coordination-os) | [Coordination OS issues](https://github.com/regen-coordination/regen-coordination-os/issues) |
+| An article or learning path | [Regen Toolkit issues](https://github.com/regen-coordination/regen-toolkit/issues) |
+| A research correction, Garden history, Geo tools or the review pilot | [Regen Knowledge Commons issues](https://github.com/regen-coordination/knowledge-commons/issues) |
+| A participating node, shared skill or network coordination | [Regen Coordination OS issues](https://github.com/regen-coordination/regen-coordination-os/issues) |
+| Setting up Org OS or using the Hub, portals or knowledge management tools | [Org OS issues](https://github.com/regen-coordination/org-os-template/issues) |
 
 Use the [project map](https://github.com/regen-coordination/knowledge-commons/blob/main/docs/MAP.md) to find the right home for a question. For changes to these shared guidelines or the organization profile, open a [pull request in the `.github` repository](https://github.com/regen-coordination/.github/pulls).
 

@@ -4,9 +4,10 @@ Help regenerative communities share knowledge, build useful tools, and learn fro
 
 ## Find the right project
 
-- [Regen Knowledge Commons](https://github.com/regen-coordination/knowledge-commons) for knowledge infrastructure, commoning documentation, and Geo tooling.
-- [Regen Toolkit](https://github.com/regen-coordination/regen-toolkit) for practical educational resources.
-- [Regen Coordination OS](https://github.com/regen-coordination/regen-coordination-os) for organizational memory, coordination workflows, and shared skills.
+- Improve an article or a learning path in [Regen Toolkit](https://github.com/regen-coordination/regen-toolkit).
+- Correct a research reference, improve Geo tools or work on the ingestion and review pilot in [Regen Knowledge Commons](https://github.com/regen-coordination/knowledge-commons). For a correction, link the passage and the source that supports the change.
+- Update a node record, a shared skill or the network’s federation details in [Regen Coordination OS](https://github.com/regen-coordination/regen-coordination-os).
+- Improve the reusable framework, Hub, portals or knowledge management tools in [Org OS](https://github.com/regen-coordination/org-os-template).
 
 Use the [project map](https://github.com/regen-coordination/knowledge-commons/blob/main/docs/MAP.md) if you are unsure where work belongs. Each repository's README, contributor guidance, license, and working instructions define its scope and requirements.
 
