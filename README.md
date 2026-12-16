@@ -1,14 +1,13 @@
 # Regen Coordination on GitHub
 
-Regen Coordination brings people and projects together to strengthen coordination across regenerative communities. Our shared work connects knowledge, practical tools, and organizational learning so communities can build on one another's experience.
-
-This repository holds our [organization profile](profile/README.md) and shared contribution guidance.
+This repository holds the [organization profile](profile/README.md) and shared guidance for people contributing across Regen Coordination.
 
 ## Find a project
 
-- [Regen Knowledge Commons](https://github.com/regen-coordination/knowledge-commons): shared knowledge infrastructure, commoning documentation, and Geo tooling.
-- [Regen Toolkit](https://github.com/regen-coordination/regen-toolkit): practical learning resources for regenerative communities using web3 tools.
-- [Regen Coordination OS](https://github.com/regen-coordination/regen-coordination-os): organizational memory, coordination workflows, shared skills, and network knowledge.
+- [Regen Toolkit](https://github.com/regen-coordination/regen-toolkit) offers web3 learning paths for newcomers, local organizers and people building a knowledge commons.
+- [Regen Knowledge Commons](https://github.com/regen-coordination/knowledge-commons) preserves the [working group’s research](https://github.com/regen-coordination/knowledge-commons/blob/main/docs/working-group.md), Geo tools and a locally tested pilot for extracting and reviewing claims.
+- [Regen Coordination OS](https://github.com/regen-coordination/regen-coordination-os) holds this network’s records, shared skills and federation details.
+- [Org OS](https://github.com/regen-coordination/org-os-template) is a framework other organizations can use to manage records, proposals, tasks and public pages.
 
 The [project map](https://github.com/regen-coordination/knowledge-commons/blob/main/docs/MAP.md) explains how these projects relate. Each project maintains its own scope, working status, and contribution requirements.
 
@@ -35,5 +34,7 @@ See [GitHub's default community file documentation](https://docs.github.com/en/c
 No organization-wide sponsorship destination is configured in this repository. When funding destinations are approved for Regen Coordination, add `.github/FUNDING.yml` using [GitHub's supported configuration](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository).
 
 Funded contribution work requires a separate agreement as described in the [contribution guide](CONTRIBUTING.md).
+
 ## Licensing
+
 Licensing for new Regen Coordination work in this repository is pending agreement. No license has been selected for that work.
